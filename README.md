@@ -1,5 +1,5 @@
 # Agenda-Rec
-Agenda-Rec: an address book that saves contacts as Delphi records in compressed files
+Agenda-Rec: An address book that saves contacts as records in compressed files
 
 
 
